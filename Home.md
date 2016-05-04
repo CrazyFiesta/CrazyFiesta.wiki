@@ -1,6 +1,4 @@
-
-
-![](<a href="http://es.tinypic.com?ref=epp44p" target="_blank"><img src="http://i65.tinypic.com/epp44p.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
+![](http://oi65.tinypic.com/epp44p.jpg)
 
 **16/04/2016** - Comenzamos con el proyecto.             
                  Inicio de la etapa de elicitación de requerimientos.            
