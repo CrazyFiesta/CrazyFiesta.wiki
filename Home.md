@@ -1,6 +1,6 @@
 ![](http://oi65.tinypic.com/epp44p.jpg)
 
-```16/04/2016``` - Comenzamos con el proyecto.             
+**16/04/2016** - Comenzamos con el proyecto.             
                  Inicio de la etapa de elicitación de requerimientos.            
                  Realizamos las dos primeras entrevistas.
 
