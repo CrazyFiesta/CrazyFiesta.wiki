@@ -18,5 +18,5 @@
 **03/05/2016** - Creación del logo de la organización.
 
 **04/05/2015** - Plantillas de las entrevistas completas.           
-               - Completando SRS.
+               - Completando SRS.       
                - Creación del proyecto en Github.
