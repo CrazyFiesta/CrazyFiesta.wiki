@@ -1,6 +1,6 @@
 **16/04/2016** - Comienzo del proyecto.             
-                 Inicio de la etapa de elicitación de requerimientos.            
-                 Realización primeras dos entrevistas.
+               - Inicio de la etapa de elicitación de requerimientos.            
+               - Realización primeras dos entrevistas.
 
 **25/04/2016** - Transcripción de las dos entrevistas.
 
@@ -9,14 +9,14 @@
 **29/04/2016** - Formulación de las preguntas para las próximas entrevistas.
 
 **30/04/2016** - Entrega de cuestionarios al cliente.   
-                 Realización de las dos entrevistas.              
-                 Devolución de los cuestionarios.
+               - Realización de las dos entrevistas.              
+               - Devolución de los cuestionarios.
 
 **01/05/2016** - Transcripción de las dos entrevistas.                
-                 Transcripción del cuestionario.
+               - Transcripción del cuestionario.
 
 **03/05/2016** - Creación del logo de la organización.
 
 **04/05/2015** - Plantillas de las entrevistas completas.           
-                 Completando SRS.
-                 Creación del proyecto en Github.
+               - Completando SRS.
+               - Creación del proyecto en Github.
