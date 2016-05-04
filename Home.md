@@ -19,4 +19,4 @@
 **03/05/2016** - Creamos el logo de la organización.
 
 **04/05/2015** - Completamos las plantillas de las entrevistas.           
-               - Completamos el SRS.
+                 Completamos el SRS.
