@@ -26,5 +26,5 @@
 ***
 
 **04/05/2015** - Plantillas de las entrevistas completas.           
-               - Completando SRS.       
-               - Creación del proyecto en Github.
+               - SRS completo.       
+               - Creación del proyecto en Github.  
