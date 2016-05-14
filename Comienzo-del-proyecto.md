@@ -25,6 +25,8 @@
 **03/05/2016** - Creación del logo de la organización.
 ***
 
-**04/05/2015** - Plantillas de las entrevistas completas.           
+**04/05/2016** - Plantillas de las entrevistas completas.           
                - SRS completo.       
                - Creación del proyecto en Github.  
+
+**15/05/2016** - Creación del modelo entidad-relacion.
