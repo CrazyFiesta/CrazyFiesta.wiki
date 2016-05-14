@@ -30,5 +30,5 @@
                - Creación del proyecto en Github.  
 ***
 
-**15/05/2016** - Creación del modelo entidad-relación.   
+**14/05/2016** - Creación del modelo entidad-relación.   
 -Comienzo de la realización de historias de usuario.
