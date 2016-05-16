@@ -31,4 +31,7 @@
 ***
 
 **14/05/2016** - Creación del modelo entidad-relación.   
--Comienzo de la realización de historias de usuario.
+-Comienzo de la realización de historias de usuario.   
+***
+
+**15/05/2016** - Finalización del modelo entidad-relación.
