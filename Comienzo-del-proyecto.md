@@ -34,4 +34,7 @@
 -Comienzo de la realización de historias de usuario.   
 ***
 
-**15/05/2016** - Finalización del modelo entidad-relación.
+**15/05/2016** - Finalización del modelo entidad-relación.   
+***
+
+**16/05/2016** - Finalización de las historias de usuario.  
