@@ -31,7 +31,7 @@
 ***
 
 **14/05/2016** - Creación del modelo entidad-relación.   
-- Creación de las historias de usuario en PivotalTracker.   
+               - Creación de las historias de usuario en PivotalTracker.   
 ***
 
 **15/05/2016** - Finalización del modelo entidad-relación.   
