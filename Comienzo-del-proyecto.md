@@ -3,6 +3,8 @@
                - Realización primeras dos entrevistas.
 ***
 
+**20/04/2016** - Aprendizaje sobre gestión de proyectos.
+***
 
 **25/04/2016** - Transcripción de las dos entrevistas.
 ***
@@ -40,4 +42,9 @@
 **16/05/2016** - Finalización de las historias de usuario.  
 ***
 
-**17/06/2016** - Comienzo del plan de gestión de proyecto. 
+**17/05/2016** - Comienzo del plan de gestión de proyecto.
+***
+
+**18/05/2016** - El equipo recibio una capacitación en la metodología agil SCRUM y sobre el diseño de interfaces.
+               - Finalización del plan de gestión de proyecto.
+***
