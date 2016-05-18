@@ -28,7 +28,7 @@
 ***
 
 **04/05/2016** - Plantillas de las entrevistas completas.           
-               - SRS completo.       
+               - [SRS](https://github.com/CrazyFiesta/CrazyFiesta/blob/master/SRS.doc) completo.       
                - Creación del proyecto en [Github](https://github.com/CrazyFiesta/CrazyFiesta). 
 ***
 
@@ -46,6 +46,6 @@
 ***
 
 **18/05/2016** - El equipo recibio una capacitación en la metodología agil SCRUM y sobre el diseño de interfaces.  
-       - Finalización del plan de gestión de proyecto ([PGP](https://github.com/CrazyFiesta/CrazyFiesta/blob/master/PGP.doc))
+       - Finalización del plan de gestión de proyecto ([PGP](https://github.com/CrazyFiesta/CrazyFiesta/blob/master/PGP.doc)).
 
 ***
