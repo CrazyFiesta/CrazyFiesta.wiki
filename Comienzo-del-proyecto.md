@@ -3,7 +3,7 @@
                - Realización primeras dos entrevistas.
 ***
 
-**20/04/2016** - Aprendizaje sobre gestión de proyectos.
+**20/04/2016** - Aprendizaje sobre gestión de proyectos. 
 ***
 
 **25/04/2016** - Transcripción de las dos entrevistas.
@@ -29,22 +29,23 @@
 
 **04/05/2016** - Plantillas de las entrevistas completas.           
                - SRS completo.       
-               - Creación del proyecto en Github.  
+               - Creación del proyecto en [[Github|https://github.com/CrazyFiesta/CrazyFiesta]]. 
 ***
 
 **14/05/2016** - Creación del modelo entidad-relación.   
-               - Creación de las historias de usuario en PivotalTracker.   
+               - Creación de las historias de usuario en [PivotalTracker](https://www.pivotaltracker.com/n/projects/1583001).   
 ***
 
 **15/05/2016** - Finalización del modelo entidad-relación.   
 ***
 
-**16/05/2016** - Finalización de las historias de usuario.  
+**16/05/2016** - Finalización de las historias de usuario en [PivotalTracker](https://www.pivotaltracker.com/n/projects/1583001).  
 ***
 
 **17/05/2016** - Comienzo del plan de gestión de proyecto.
 ***
 
-**18/05/2016** - El equipo recibio una capacitación en la metodología agil SCRUM y sobre el diseño de interfaces.
-               - Finalización del plan de gestión de proyecto.
+**18/05/2016** - El equipo recibio una capacitación en la metodología agil SCRUM y sobre el diseño de interfaces.  
+       - Finalización del plan de gestión de proyecto
+
 ***
