@@ -31,10 +31,13 @@
 ***
 
 **14/05/2016** - Creación del modelo entidad-relación.   
--Comienzo de la realización de historias de usuario.   
+- Creación de las historias de usuario en PivotalTracker.   
 ***
 
 **15/05/2016** - Finalización del modelo entidad-relación.   
 ***
 
 **16/05/2016** - Finalización de las historias de usuario.  
+***
+
+**17/06/2016** - Comienzo del plan de gestión de proyecto. 
