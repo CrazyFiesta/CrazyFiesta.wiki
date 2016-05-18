@@ -24,12 +24,12 @@
                - Transcripción del cuestionario.
 ***
 
-**03/05/2016** - Creación del [[logo]|https://camo.githubusercontent.com/0e7eebae47ca1dc9bdef51dba1c46b16d13f72f3/687474703a2f2f6f6936352e74696e797069632e636f6d2f6570703434702e6a7067]] de la organización.
+**03/05/2016** - Creación del [logo](https://camo.githubusercontent.com/0e7eebae47ca1dc9bdef51dba1c46b16d13f72f3/687474703a2f2f6f6936352e74696e797069632e636f6d2f6570703434702e6a7067) de la organización.
 ***
 
 **04/05/2016** - Plantillas de las entrevistas completas.           
                - SRS completo.       
-               - Creación del proyecto en [[Github|https://github.com/CrazyFiesta/CrazyFiesta]]. 
+               - Creación del proyecto en [Github](https://github.com/CrazyFiesta/CrazyFiesta). 
 ***
 
 **14/05/2016** - Creación del modelo entidad-relación.   
