@@ -46,6 +46,6 @@
 ***
 
 **18/05/2016** - El equipo recibio una capacitación en la metodología agil SCRUM y sobre el diseño de interfaces.  
-       - Finalización del plan de gestión de proyecto
+       - Finalización del plan de gestión de proyecto ([PGP](https://github.com/CrazyFiesta/CrazyFiesta/blob/master/PGP.doc))
 
 ***
