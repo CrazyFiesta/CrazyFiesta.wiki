@@ -36,7 +36,7 @@
                - Creación de las historias de usuario en [PivotalTracker](https://www.pivotaltracker.com/n/projects/1583001).   
 ***
 
-**15/05/2016** - Finalización del modelo entidad-relación.   
+**15/05/2016** - Finalización del [modelo entidad-relación](https://www.gliffy.com/go/publish/image/10612641/L.png).   
 ***
 
 **16/05/2016** - Finalización de las historias de usuario en [PivotalTracker](https://www.pivotaltracker.com/n/projects/1583001).  
