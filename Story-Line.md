@@ -49,3 +49,7 @@
        - Finalización del plan de gestión de proyecto ([PGP](https://github.com/CrazyFiesta/CrazyFiesta/blob/master/PGP.doc)).
 
 ***
+
+**27/05/2016** - Corrección del plan de gestión de proyecto ([PGP](https://github.com/CrazyFiesta/CrazyFiesta/blob/master/PGP%20-%20Correcci%C3%B3n.doc)).
+
+***
