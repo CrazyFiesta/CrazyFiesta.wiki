@@ -63,8 +63,8 @@
 
 ***
 
-**01/06/2016** - Finalización del Diseño de interfaces.
-               - Finalización del Plan de gestión de proyecto: Anexo de administración del tratamiento de riesgos.
+**01/06/2016** - Finalización del ([Diseño de interfaces]https://github.com/CrazyFiesta/CrazyFiesta/blob/master/Dise%C3%B1o%20de%20Interfaces.doc).
+               - Finalización del ([Plan de gestión de proyecto: Anexo de administración del tratamiento de riesgos]https://github.com/CrazyFiesta/CrazyFiesta/blob/master/Riesgos.doc).
 
 ***
 
