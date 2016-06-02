@@ -53,3 +53,18 @@
 **27/05/2016** - Corrección del plan de gestión de proyecto ([PGP](https://github.com/CrazyFiesta/CrazyFiesta/blob/master/PGP%20-%20Correcci%C3%B3n.doc)).
 
 ***
+
+**28/05/2016** - Planificacion del primer sprint.
+
+***
+
+**31/05/2016** - Comienzo del Diseño de interfaces.
+               - Comienzo del Plan de gestión de proyecto: Anexo de administración del tratamiento de riesgos.
+
+***
+
+**01/06/2016** - Finalización del Diseño de interfaces.
+               - Finalización del Plan de gestión de proyecto: Anexo de administración del tratamiento de riesgos.
+
+***
+
