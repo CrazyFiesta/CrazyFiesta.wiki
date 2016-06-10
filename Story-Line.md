@@ -81,6 +81,6 @@
 
 ***
 
-**10/06/2016** - Creación de los módulos "modificar una fiesta", ""dar de baja fiesta".
+**10/06/2016** - Creación de los módulos "modificar una fiesta", "dar de baja fiesta".
 
 ***
