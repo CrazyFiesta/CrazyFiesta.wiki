@@ -68,7 +68,7 @@
 
 ***
 
-**07/06/2016** - Comienzo del desarrollo del software en C.
+**07/06/2016** - Comienzo del desarrollo del software en C.     
 -Creación de los módulos "dar de alta usuario", "modificar contraseña".
 
 ***
