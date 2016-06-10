@@ -68,3 +68,19 @@
 
 ***
 
+**07/06/2016** - Comienzo del desarrollo del software en C.
+-Creación de los módulos "dar de alta usuario", "modificar contraseña".
+
+***
+
+**08/06/2016** - Creación de los módulos "listado de fiestas", "listado de usuarios".
+
+***
+
+**09/06/2016** - Creación de los módulos "dar de baja usuario", "dar de alta fiesta".
+
+***
+
+**10/06/2016** - Creación de los módulos "modificar una fiesta", ""dar de baja fiesta".
+
+***
