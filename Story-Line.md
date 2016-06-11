@@ -85,6 +85,6 @@
 
 ***
 
-**11/06/2016** -Finalizacion del primer sprint y primer demo.    
+**11/06/2016** - Primer demo.    
 
 ***
