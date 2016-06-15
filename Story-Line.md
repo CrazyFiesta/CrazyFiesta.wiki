@@ -54,7 +54,8 @@
 
 ***
 
-**28/05/2016** - Planificacion del primer sprint.
+**28/05/2016** - Comienzo del primer sprint.
+-Planificacion del primer sprint.
 
 ***
 
@@ -82,11 +83,15 @@
 ***
 
 **10/06/2016** - Creación de los módulos "modificar una fiesta", "dar de baja fiesta".
-
+-Merge de los módulos.
+ 
 ***
 
 **11/06/2016** - Primer demo.    
-
+-Comienzo del segundo sprint. 
+  
 ***
 
 **15/06/2016** - Corrección del modulo "dar de alta usuario".   
+
+***
