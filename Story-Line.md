@@ -88,3 +88,5 @@
 **11/06/2016** - Primer demo.    
 
 ***
+
+**15/06/2016** - Corrección del modulo "dar de alta usuario".   
