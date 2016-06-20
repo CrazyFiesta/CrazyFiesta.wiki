@@ -95,3 +95,8 @@
 **15/06/2016** - Corrección del modulo "dar de alta usuario".   
 
 ***
+
+**19/06/2016** - Planificación del segundo sprint.   
+
+**
+
