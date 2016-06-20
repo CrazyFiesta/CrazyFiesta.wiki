@@ -98,5 +98,5 @@
 
 **19/06/2016** - Planificación del segundo sprint.   
 
-**
+***
 
