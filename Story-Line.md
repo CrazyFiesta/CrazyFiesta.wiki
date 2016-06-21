@@ -100,3 +100,7 @@
 
 ***
 
+**20/06/2016** - Creación del modulo "dar de alta proveedor".    
+
+***
+
