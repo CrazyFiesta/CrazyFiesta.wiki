@@ -100,7 +100,15 @@
 
 ***
 
-**20/06/2016** - Creación del modulo "dar de alta proveedor".    
+**20/06/2016** - Creación del modulo "iniciar sesión".    
+
+***
+
+**21/06/2016** - Creación de los módulos "dar de alta producto", "dar de baja producto", "modificar producto", "listado de productos".   
+
+***
+
+**22/06/2016** - Creación de los módulos "dar de alta proveedor", "modificar proveedor", "listado de proveedores", "dar de baja proveedor".   
 
 ***
 
