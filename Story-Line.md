@@ -108,7 +108,8 @@
 
 ***
 
-**22/06/2016** - Creación de los módulos "dar de alta proveedor", "modificar proveedor", "listado de proveedores", "dar de baja proveedor".   
+**22/06/2016** - Creación de los módulos "dar de alta proveedor", "modificar proveedor", "listado de proveedores", "dar de baja proveedor".
 
 ***
 
+**23/06/2016** - Creación del modulo "Cerrar sesión".
