@@ -112,4 +112,13 @@
 
 ***
 
-**23/06/2016** - Creación del modulo "Cerrar sesión".
+**23/06/2016** - Creación del modulo "Cerrar sesión".    
+-Corrección del modulo "dar de alta fiesta".    
+
+***
+
+**25/06/2016** - Segunda demo.   
+-Comienzo del tercer sprint.     
+
+***
+
