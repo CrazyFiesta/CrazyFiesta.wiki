@@ -122,3 +122,11 @@
 
 ***
 
+**29/06/2016** - Correccion de los modulos "iniciar sesion", "dar de baja proveedor", "modificar proveedor", "dar de alta proveedor", "dar de alta producto", "modificar producto", "listado de productos".
+
+***
+
+**04/07/2016** - Planificación del tercer sprint.    
+
+***
+
