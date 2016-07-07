@@ -122,7 +122,7 @@
 
 ***
 
-**29/06/2016** - Correccion de los modulos "iniciar sesion", "dar de baja proveedor", "modificar proveedor", "dar de alta proveedor", "dar de alta producto", "modificar producto", "listado de productos".
+**29/06/2016** - Corrección de los módulos "iniciar sesión", "dar de baja proveedor", "modificar proveedor", "dar de alta proveedor", "dar de alta producto", "modificar producto", "listado de productos".
 
 ***
 
@@ -130,3 +130,6 @@
 
 ***
 
+**05/07/2016** - Creación de los módulos "realizar una venta", "realizar una compra", "ver detalle de un producto".       
+
+***
