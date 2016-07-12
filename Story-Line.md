@@ -145,3 +145,11 @@
 **11/07/2016** - Modificaciones en los módulos "realizar compra" y "realizar venta".    
 
 ***
+
+**12/07/2016** - Modificaciones y correcciones generales para la tercera demo.     
+
+***
+
+**13/07/2016** - Tercera y ultima demo.     
+
+*** 
