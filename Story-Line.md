@@ -133,3 +133,15 @@
 **05/07/2016** - Creación de los módulos "realizar una venta", "realizar una compra", "ver detalle de un producto".       
 
 ***
+
+**08/07/2016** - Creación de los módulos "stock mínimo", "listado de productos faltantes", "listado de ventas".    
+
+***
+
+**09/07/2016** - Creación de los módulos "listado de una venta entre fechas para una fiesta", "listado de usuarios ordenado por cantidad de ventas que realizaron en una fiesta".     
+
+***
+
+**11/07/2016** - Modificaciones en los módulos "realizar compra" y "realizar venta".    
+
+***
